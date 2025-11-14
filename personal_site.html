@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Name] · Product Leader</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fb;
+      --fg: #1d1d1f;
+      --accent: #3866f2;
+      --muted: #5f6368;
+      --card: #ffffff;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      padding: 40px;
+      border-radius: 24px;
+      background: radial-gradient(circle at top right, rgba(56, 102, 242, 0.15), transparent 65%), var(--card);
+      box-shadow: 0 20px 60px rgba(23, 26, 31, 0.12);
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid rgba(56, 102, 242, 0.3);
+      background: #dfe4ff;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      max-width: 65ch;
+    }
+
+    .hero-copy {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 102, 242, 0.12);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .cta a {
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 999px;
+      padding: 10px 20px;
+      border: 1px solid transparent;
+      transition: 200ms ease;
+    }
+
+    .cta-primary {
+      background: var(--accent);
+      color: white;
+      box-shadow: 0 8px 20px rgba(56, 102, 242, 0.4);
+    }
+
+    .cta-secondary {
+      color: var(--accent);
+      border-color: rgba(56, 102, 242, 0.4);
+    }
+
+    section {
+      margin-top: 56px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 24px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: 0 12px 30px rgba(30, 41, 59, 0.08);
+    }
+
+    .timeline {
+      border-left: 2px solid rgba(0, 0, 0, 0.08);
+      margin-left: 6px;
+      padding-left: 24px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 32px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -34px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(56, 102, 242, 0.18);
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.04);
+      font-size: 0.9rem;
+      color: var(--fg);
+    }
+
+    footer {
+      margin-top: 72px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <img src="https://via.placeholder.com/280x280.png?text=Headshot" alt="Profile photo placeholder" />
+      <div class="hero-copy">
+        <span class="badge">OPEN TO BOARD + ADVISORY</span>
+        <h1>[Your Name]</h1>
+        <p>[Human-centered product & AI leader blending strategy, experimentation, and builder energy to launch lovable experiences at scale.]</p>
+        <div class="cta">
+          <a class="cta-primary" href="[link-to-resume.pdf]" target="_blank" rel="noopener">Download Résumé</a>
+          <a class="cta-secondary" href="https://www.linkedin.com/in/rammuthukrishnan/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Snapshot</h2>
+      <div class="cards">
+        <article class="card">
+          <strong>🧭 Now</strong>
+          <p>[VP of Product @ Emerging AI Venture · Driving the 0→1 strategy for multimodal copilots across enterprise workflows.]</p>
+        </article>
+        <article class="card">
+          <strong>🏁 Superpower</strong>
+          <p>[Translating ambiguous problems into high-velocity product bets backed by data, storytelling, and cross-functional trust.]</p>
+        </article>
+        <article class="card">
+          <strong>📍 Based In</strong>
+          <p>[City, Country · Available for hybrid or remote leadership roles.]</p>
+        </article>
+        <article class="card">
+          <strong>🎯 Focus Areas</strong>
+          <p>[Applied AI · Growth Platforms · B2B2C Ecosystems · Builder Communities]</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience Highlights</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>[Head of Product · Company A]</h3>
+          <p><em>[2023 – Present · San Francisco, CA]</em></p>
+          <p>[Scaled a 12-person PM org to 35 while shipping a global marketplace relaunch that lifted qualified pipeline by 48%. Led AI copilots for GTM teams from zero to 60k MAUs.]</p>
+        </div>
+        <div class="timeline-item">
+          <h3>[Director, Product Strategy · Company B]</h3>
+          <p><em>[2019 – 2023 · New York, NY]</em></p>
+          <p>[Owned a $120M ARR product line, introduced experimentation pods, and launched 3 net-new products covering SMB to enterprise.]</p>
+        </div>
+        <div class="timeline-item">
+          <h3>[Product Lead · Company C]</h3>
+          <p><em>[2016 – 2019 · Remote]</em></p>
+          <p>[Built platform foundations, modernized the design system, and championed customer advisory councils to shorten roadmap cycles.]</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Signature Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <strong>Copilot for Operators</strong>
+          <p>[Multimodal assistant trained on institutional knowledge, launched with precision recall guardrails and tiered rollout playbooks.]</p>
+        </article>
+        <article class="card">
+          <strong>Global Partner Exchange</strong>
+          <p>[Two-sided marketplace aligning incentives for resellers, solution architects, and customer success with transparent health metrics.]</p>
+        </article>
+        <article class="card">
+          <strong>Risk Engine Refresh</strong>
+          <p>[Realtime analytics layer powering trust & safety interventions across 40+ markets, cutting fraud loss by 32% YoY.]</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Speaking & Writing</h2>
+      <div class="cards">
+        <article class="card">
+          <strong>[Keynote · Future of Work Summit]</strong>
+          <p>[Building human-in-the-loop AI that teams actually trust.]</p>
+        </article>
+        <article class="card">
+          <strong>[Podcast · Product Storytelling]</strong>
+          <p>[Lessons from scaling experimentation cultures in regulated industries.]</p>
+        </article>
+        <article class="card">
+          <strong>[Newsletter · Builder’s Field Notes]</strong>
+          <p>[Monthly signal on AI-native workflows, leadership rituals, and product craft.]</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Toolbox</h2>
+      <div class="chip-row">
+        <span class="chip">AI Product Strategy</span>
+        <span class="chip">Full-Funnel Growth</span>
+        <span class="chip">Marketplace Design</span>
+        <span class="chip">Experimentation</span>
+        <span class="chip">Executive Storytelling</span>
+        <span class="chip">People Leadership</span>
+        <span class="chip">OKR Architecture</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="cards">
+        <article class="card">
+          <p><strong>Email</strong><br>[you@email.com]</p>
+          <p><strong>Calendly</strong><br>[calendly.com/your-handle]</p>
+          <p><strong>Other</strong><br>[AngelList · Substack · Portfolio]</p>
+        </article>
+        <article class="card">
+          <p>[“Open to collaborating on advisory roles, investing in builder communities, and pressure-testing bold product bets.”]</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> [Your Name] · Built for conversations that matter.
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
